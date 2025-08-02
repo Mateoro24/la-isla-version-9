@@ -1,0 +1,29 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Monkey face -->
+  <circle cx="32" cy="32" r="20" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+  
+  <!-- Inner face -->
+  <circle cx="32" cy="34" r="14" fill="#F4A460"/>
+  
+  <!-- Eyes -->
+  <circle cx="26" cy="28" r="3" fill="#FFFFFF"/>
+  <circle cx="38" cy="28" r="3" fill="#FFFFFF"/>
+  <circle cx="26" cy="28" r="2" fill="#000000"/>
+  <circle cx="38" cy="28" r="2" fill="#000000"/>
+  
+  <!-- Surprised expression -->
+  <circle cx="26" cy="28" r="3" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+  <circle cx="38" cy="28" r="3" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+  
+  <!-- Nose -->
+  <ellipse cx="32" cy="34" rx="2" ry="1" fill="#000000"/>
+  
+  <!-- Open mouth -->
+  <circle cx="32" cy="40" r="3" fill="#000000"/>
+  
+  <!-- Ears -->
+  <circle cx="18" cy="24" r="6" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+  <circle cx="46" cy="24" r="6" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+  <circle cx="18" cy="24" r="3" fill="#F4A460"/>
+  <circle cx="46" cy="24" r="3" fill="#F4A460"/>
+</svg>

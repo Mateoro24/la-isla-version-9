@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" style="image-rendering: pixelated;">
+  <!-- Habbo Beach Chair - Summer Collection -->
+  <!-- Chair back -->
+  <rect x="16" y="8" width="32" height="24" fill="#FF6B35" stroke="#CC4125" stroke-width="2"/>
+  <rect x="18" y="10" width="4" height="20" fill="#FFD23F"/>
+  <rect x="26" y="10" width="4" height="20" fill="#FF6B35"/>
+  <rect x="34" y="10" width="4" height="20" fill="#FFD23F"/>
+  <rect x="42" y="10" width="4" height="20" fill="#FF6B35"/>
+  
+  <!-- Chair seat -->
+  <rect x="16" y="32" width="32" height="16" fill="#FF6B35" stroke="#CC4125" stroke-width="2"/>
+  <rect x="18" y="34" width="4" height="12" fill="#FFD23F"/>
+  <rect x="26" y="34" width="4" height="12" fill="#FF6B35"/>
+  <rect x="34" y="34" width="4" height="12" fill="#FFD23F"/>
+  <rect x="42" y="34" width="4" height="12" fill="#FF6B35"/>
+  
+  <!-- Chair legs -->
+  <rect x="18" y="48" width="4" height="12" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+  <rect x="42" y="48" width="4" height="12" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" style="image-rendering: pixelated;">
+  <!-- Habbo Surfboard - Summer Collection -->
+  <!-- Main board -->
+  <ellipse cx="32" cy="32" rx="8" ry="28" fill="#00CED1" stroke="#008B8B" stroke-width="2"/>
+  
+  <!-- Board design -->
+  <ellipse cx="32" cy="20" rx="6" ry="8" fill="#FFD23F"/>
+  <ellipse cx="32" cy="32" rx="6" ry="8" fill="#FF6B35"/>
+  <ellipse cx="32" cy="44" rx="6" ry="8" fill="#FF1493"/>
+  
+  <!-- Fin -->
+  <polygon points="28,56 32,60 36,56 32,52" fill="#2E5A8A" stroke="#1E3A5F" stroke-width="1"/>
+</svg>

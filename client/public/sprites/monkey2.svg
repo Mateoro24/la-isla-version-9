@@ -1,0 +1,28 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Monkey face -->
+  <circle cx="32" cy="32" r="20" fill="#A0522D" stroke="#8B4513" stroke-width="2"/>
+  
+  <!-- Inner face -->
+  <circle cx="32" cy="34" r="14" fill="#DEB887"/>
+  
+  <!-- Eyes -->
+  <circle cx="26" cy="28" r="3" fill="#FFFFFF"/>
+  <circle cx="38" cy="28" r="3" fill="#FFFFFF"/>
+  <circle cx="26" cy="28" r="2" fill="#000000"/>
+  <circle cx="38" cy="28" r="2" fill="#000000"/>
+  
+  <!-- Winking eye -->
+  <path d="M 34 26 L 42 26 L 38 30 Z" fill="#000000"/>
+  
+  <!-- Nose -->
+  <ellipse cx="32" cy="34" rx="2" ry="1" fill="#000000"/>
+  
+  <!-- Smile -->
+  <path d="M 26 38 Q 32 44 38 38" stroke="#000000" stroke-width="2" fill="none"/>
+  
+  <!-- Ears -->
+  <circle cx="18" cy="24" r="6" fill="#A0522D" stroke="#8B4513" stroke-width="1"/>
+  <circle cx="46" cy="24" r="6" fill="#A0522D" stroke="#8B4513" stroke-width="1"/>
+  <circle cx="18" cy="24" r="3" fill="#DEB887"/>
+  <circle cx="46" cy="24" r="3" fill="#DEB887"/>
+</svg>
